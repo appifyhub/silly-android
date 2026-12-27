@@ -1,13 +1,16 @@
-                                 Apache License
-                           Version 2.0, January 2004
-                        http://www.apache.org/licenses/
+                Open Attribution & No-AI-Training License
+                        Version 1.0, December 2026
+                https://github.com/appifyhub/oanat-license
+               SPDX-License-Identifier: LicenseRef-OANAT-1.0
+
+   Copyright (c) 2026 AppifyHub
 
    TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION
 
    1. Definitions.
 
       "License" shall mean the terms and conditions for use, reproduction,
-      and distribution as defined by Sections 1 through 9 of this document.
+      and distribution as defined by Sections 1 through 10 of this document.
 
       "Licensor" shall mean the copyright owner or entity authorized by
       the copyright owner that is granting the License.
@@ -63,12 +66,57 @@
       on behalf of whom a Contribution has been received by Licensor and
       subsequently incorporated within the Work.
 
-   2. Grant of Copyright License. Subject to the terms and conditions of
-      this License, each Contributor hereby grants to You a perpetual,
-      worldwide, non-exclusive, no-charge, royalty-free, irrevocable
-      copyright license to reproduce, prepare Derivative Works of,
-      publicly display, publicly perform, sublicense, and distribute the
-      Work and such Derivative Works in Source or Object form.
+   2. Grant of Copyright License. Subject to the terms, conditions, and
+      exclusions of this License (including Section 2A), each Contributor
+      hereby grants to You a perpetual, worldwide, non-exclusive, no-charge,
+      royalty-free, irrevocable copyright license to reproduce, prepare
+      Derivative Works of, publicly display, publicly perform, sublicense,
+      and distribute the Work and such Derivative Works in Source or Object
+      form.
+
+   2A. AI Training Exclusion and Reservation of Rights. This Section 2A is
+      a limitation on the scope of the license grant in Section 2 and an
+      express reservation of rights, including an express opt-out from text
+      and data mining under Article 4(3) of EU Directive 2019/790 and
+      equivalent laws worldwide, except as non-waivable law requires.
+
+      (a) Excluded AI Training Uses. Without prior written permission from
+          the Licensor, no license, permission, or right under copyright,
+          database rights, or otherwise is granted to copy, scrape, ingest,
+          retain, or use the Work or any Derivative Works (in whole or in
+          part) to train, pre-train, post-train, fine-tune, reinforce,
+          distill, evaluate, benchmark, generate synthetic training data
+          for, or include in any dataset used to develop or improve any
+          machine learning or artificial intelligence model or system.
+
+      (b) Flow-Down and No Pass-Through. No licensee or intermediary may
+          sublicense, transfer, curate, or knowingly supply the Work or any
+          Derivative Works for any use excluded under Section 2A(a). Any
+          redistribution or Derivative Work must remain subject to this
+          Section 2A. Copyright notices, this License, and attribution
+          metadata (including copyright management information under
+          17 U.S.C. § 1202(c) and equivalent laws) may not be removed or
+          altered during copying, scraping, or distribution.
+
+      (c) Explicitly Permitted Uses. Notwithstanding Section 2A(a):
+          (i) Search, Indexing, and Referencing. Search engines, web
+              crawlers, and artificial intelligence search or answer systems
+              may index, retrieve, quote, summarize, link to, and reference
+              the Work with attribution to the Licensor, provided the Work
+              is not retained for any use excluded under Section 2A(a).
+          (ii) Human and AI-Assisted Use and Editing. You may use the Work
+              with third-party artificial intelligence tools or coding
+              assistants to read, edit, debug, analyze, or run the Work for
+              Your own compliant purposes. That service is permitted solely
+              to perform ephemeral session-scoped inference, transient
+              caching, and legally required security or abuse logging for
+              You, and receives no right—regardless of its terms of
+              service—to retain the Work or use it for any purpose excluded
+              under Section 2A(a).
+
+      (d) Termination. Any breach of Section 2A automatically terminates
+          the breaching party's rights under this License. Compliant
+          downstream recipients are unaffected.
 
    3. Grant of Patent License. Subject to the terms and conditions of
       this License, each Contributor hereby grants to You a perpetual,
@@ -97,11 +145,12 @@
       (b) You must cause any modified files to carry prominent notices
           stating that You changed the files; and
 
-      (c) You must retain, in the Source form of any Derivative Works
-          that You distribute, all copyright, patent, trademark, and
-          attribution notices from the Source form of the Work,
-          excluding those notices that do not pertain to any part of
-          the Derivative Works; and
+      (c) You must retain all copyright, patent, trademark, and attribution
+          notices from the Work in both Source form and, where applicable,
+          in documentation or a third-party notices display generated by
+          Object form distributions of any Derivative Works, excluding
+          those notices that do not pertain to any part of the Derivative
+          Works; and
 
       (d) If the Work includes a "NOTICE" text file as part of its
           distribution, then any Derivative Works that You distribute must
@@ -113,19 +162,19 @@
           documentation, if provided along with the Derivative Works; or,
           within a display generated by the Derivative Works, if and
           wherever such third-party notices normally appear. The contents
-          of the NOTICE file are for informational purposes only and
-          do not modify the License. You may add Your own attribution
-          notices within Derivative Works that You distribute, alongside
-          or as an addendum to the NOTICE text from the Work, provided
-          that such additional attribution notices cannot be construed
-          as modifying the License.
+          of the NOTICE file are for informational purposes only and do
+          not modify the License. You may add Your own attribution notices
+          within Derivative Works that You distribute, alongside or as an
+          addendum to the NOTICE text from the Work, provided that such
+          additional attribution notices cannot be construed as modifying
+          the License.
 
       You may add Your own copyright statement to Your modifications and
       may provide additional or different license terms and conditions
       for use, reproduction, or distribution of Your modifications, or
       for any such Derivative Works as a whole, provided Your use,
       reproduction, and distribution of the Work otherwise complies with
-      the conditions stated in this License.
+      the conditions stated in this License (including Section 2A).
 
    5. Submission of Contributions. Unless You explicitly state otherwise,
       any Contribution intentionally submitted for inclusion in the Work
@@ -138,7 +187,7 @@
    6. Trademarks. This License does not grant permission to use the trade
       names, trademarks, service marks, or product names of the Licensor,
       except as required for reasonable and customary use in describing the
-      origin of the Work and reproducing the content of the NOTICE file.
+      origin of the Work and reproducing attribution notices.
 
    7. Disclaimer of Warranty. Unless required by applicable law or
       agreed to in writing, Licensor provides the Work (and each
@@ -173,29 +222,30 @@
       incurred by, or claims asserted against, such Contributor by reason
       of your accepting any such warranty or additional liability.
 
+   10. Alternative Licensing. The Licensor may, at its sole discretion,
+      grant separate or alternative license terms (including commercial
+      licenses or permissions for uses excluded under Section 2A) to
+      individuals or organizations upon written request and agreement.
+
    END OF TERMS AND CONDITIONS
 
-   APPENDIX: How to apply the Apache License to your work.
+   APPENDIX: How to apply this License to your work.
 
-      To apply the Apache License to your work, attach the following
-      boilerplate notice, with the fields enclosed by brackets "{}"
-      replaced with your own identifying information. (Don't include
-      the brackets!)  The text should be enclosed in the appropriate
-      comment syntax for the file format. We also recommend that a
-      file or class name and description of purpose be included on the
-      same "printed page" as the copyright notice for easier
-      identification within third-party archives.
+      To apply this License to your work, include a copy of this LICENSE
+      file with your copyright notice, and optionally attach the following
+      boilerplate notice with the fields enclosed by brackets "{}" replaced
+      with your own identifying information.
 
-   Copyright {yyyy} {name of copyright owner}
+   Copyright (c) {yyyy} {name of copyright owner}
 
-   Licensed under the Apache License, Version 2.0 (the "License");
-   you may not use this file except in compliance with the License.
-   You may obtain a copy of the License at
+   Licensed under the Open Attribution & No-AI-Training License,
+   Version 1.0 (the "License"); you may not use this file except in
+   compliance with the License. You may obtain a copy of the License at
 
-       http://www.apache.org/licenses/LICENSE-2.0
+       https://github.com/appifyhub/oanat-license
 
    Unless required by applicable law or agreed to in writing, software
    distributed under the License is distributed on an "AS IS" BASIS,
-   WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
-   See the License for the specific language governing permissions and
-   limitations under the License.
+   WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or
+   implied. See the License for the specific language governing
+   permissions, exclusions, and limitations under the License.
